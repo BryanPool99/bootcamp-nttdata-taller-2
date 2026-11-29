@@ -12,11 +12,11 @@ import org.springframework.data.mongodb.core.mapping.Document;
 @Document(collection = "cars")
 public class Car {
 
-  @BsonId
-  private String id;
-  private String brand;
-  private String model;
-  private Double price;
-  private boolean status;
+    @BsonId
+    private String id;
+    private String brand;
+    private String model;
+    private Double price;
+    private boolean status;
 
 }
